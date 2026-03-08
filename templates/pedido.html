@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mi pedido</title>
+<link rel="stylesheet" href="/estilos/estilo.css">
+</head>
+
+<body>
+
+<h1>Productos seleccionados</h1>
+
+<ul>
+
+{% for p in carrito %}
+
+<li>{{p.nombre}} - ${{p.precio}}</li>
+
+{% endfor %}
+
+</ul>
+
+<form action="/confirmar" method="POST">
+
+<input type="text" name="nombre" placeholder="Nombre" required>
+
+<input type="text" name="direccion" placeholder="Dirección" required>
+
+<button type="submit">Confirmar pedido</button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+Como ejecutar el proyecto:
+
+1. Se debe tener descargado Python
+2. Ejecutar el siguiente comando en cmd para instalar lo necesario (Flask -> Es un framewrok que permite trabajar HTML con Python): pip install flask
+3. Ejecutar el siguiente comando en cmd: Python ruta del Python principal (python C:\Users\User\Documents\Universidad\IngeneriaSoftware\Principal.py)
+4. Abrir en el navegador el siguiente link: http://127.0.0.1:5000/

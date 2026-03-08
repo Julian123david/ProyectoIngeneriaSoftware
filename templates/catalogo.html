@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Productos</title>
+<link rel="stylesheet" href="/static/estilo.css">
+</head>
+
+<body>
+
+<h1>Repuestos disponibles</h1>
+
+{% for p in productos %}
+
+<div class="producto">
+<h3>{{p.nombre}}</h3>
+<p>${{p.precio}}</p>
+
+<a href="/agregar/{{p.id}}">
+<button>Agregar</button>
+</a>
+
+</div>
+
+{% endfor %}
+
+<a href="/pedido">
+<button>Ver pedido</button>
+</a>
+
+</body>
+</html>
